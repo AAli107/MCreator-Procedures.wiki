@@ -6,3 +6,6 @@ MCreator is an open-source software made by Pylo, which is used to make Minecraf
 
 ## What is a Procedure?
 A Procedure is the visual/block-based coding system for MCreator.
+
+## Getting Started
+To start, you first must head to the [MCreator Website](https://mcreator.net/) and download MCreator. Please look at their website to see how to set up your first mod workspace to get started.
