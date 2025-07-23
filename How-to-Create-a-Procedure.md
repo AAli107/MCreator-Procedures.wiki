@@ -18,4 +18,4 @@ To create a procedure, you must have a workspace set up. You can set up a worksp
 ***
 
 - Once you create the Procedure, you will see an Empty Procedure Editor opened. It should look similar to the Screenshot below.
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/e0beaf24-817f-4b74-a5a2-f75164c64882" />
+<img width="850" height="500" alt="image" src="https://github.com/user-attachments/assets/e0beaf24-817f-4b74-a5a2-f75164c64882" />
