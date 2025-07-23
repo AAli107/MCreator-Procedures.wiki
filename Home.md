@@ -1,4 +1,4 @@
-# What is this Wiki all about?
+## What is this Wiki all about?
 The purpose of this wiki page is to focus on and teach users how to program using the procedure system found within MCreator.
 
 ## What is MCreator?
